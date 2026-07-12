@@ -1,0 +1,18 @@
+# Agent internal snapshots
+.zamia-snapshots/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Jupyter
+.ipynb_checkpoints/
